@@ -226,7 +226,7 @@ importers:
         version: 1.0.0
       '@stoplight/better-ajv-errors':
         specifier: ^1.0.3
-        version: 1.0.3(ajv@8.20.0)
+        version: 1.0.3(ajv@8.21.0)
       '@stoplight/json-ref-readers':
         specifier: ^1.2.2
         version: 1.2.2
@@ -244,10 +244,10 @@ importers:
         version: 6.3.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       ajv:
         specifier: ^8.20.0
-        version: 8.20.0
+        version: 8.21.0
       ajv-formats:
         specifier: ^3.0.1
-        version: 3.0.1(ajv@8.20.0)
+        version: 3.0.1(ajv@8.21.0)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1508,8 +1508,8 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
-  ajv@8.20.0:
-    resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
+  ajv@8.21.0:
+    resolution: {integrity: sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -1781,8 +1781,8 @@ packages:
     resolution: {integrity: sha512-BhC+hbc5lIVjygr840n5DEkW3MQq7H9o+mc1/N7Z5uIiCFVyESLL5DIE7LNq4CYUNxy+XjA+3jRrL/h0Kt2xcg==}
     engines: {node: '>=16.9.0'}
 
-  fast-deep-equal@3.1.3:
-    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+  fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
 
   fast-diff@1.3.0:
     resolution: {integrity: sha512-VxPP4NqbUjj6MaAOafWeUn2cXWLcCtljklUtZf0Ind4XQ+QPtmA0b18zZy0jIQx+ExRVCR/ZQpBmik5lXshNsw==}
@@ -3256,14 +3256,14 @@ snapshots:
       '@openlint/openlint-parsers': 1.0.0
       '@openlint/openlint-ref-resolver': 0.1.0
       '@openlint/openlint-runtime': 0.0.1
-      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.20.0)
+      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.21.0)
       '@stoplight/json': 3.21.7
       '@stoplight/path': 1.3.2
       '@stoplight/types': 13.20.0
       '@types/json-schema': 7.0.15
-      ajv: 8.20.0
-      ajv-errors: 3.0.0(ajv@8.20.0)
-      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv: 8.21.0
+      ajv-errors: 3.0.0(ajv@8.21.0)
+      ajv-formats: 2.1.1(ajv@8.21.0)
       expr-eval-fork: 3.0.3
       jsonpath-plus: 10.4.0
       lodash: 4.18.1
@@ -3288,12 +3288,12 @@ snapshots:
       '@openlint/openlint-core': 0.1.1
       '@openlint/openlint-formats': 0.1.0
       '@openlint/openlint-runtime': 0.0.1
-      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.20.0)
+      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.21.0)
       '@stoplight/json': 3.21.7
-      ajv: 8.20.0
-      ajv-draft-04: 1.0.0(ajv@8.20.0)
-      ajv-errors: 3.0.0(ajv@8.20.0)
-      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv: 8.21.0
+      ajv-draft-04: 1.0.0(ajv@8.21.0)
+      ajv-errors: 3.0.0(ajv@8.21.0)
+      ajv-formats: 2.1.1(ajv@8.21.0)
       lodash: 4.18.1
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -3342,7 +3342,7 @@ snapshots:
       '@openlint/openlint-functions': 0.2.0
       '@stoplight/json': 3.21.7
       '@stoplight/types': 13.20.0
-      ajv: 8.20.0
+      ajv: 8.21.0
       leven: 3.1.0
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -3355,11 +3355,11 @@ snapshots:
       '@openlint/openlint-formats': 0.1.0
       '@openlint/openlint-functions': 0.2.0
       '@openlint/openlint-runtime': 0.0.1
-      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.20.0)
+      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.21.0)
       '@stoplight/json': 3.21.7
       '@stoplight/types': 13.20.0
-      ajv: 8.20.0
-      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv: 8.21.0
+      ajv-formats: 2.1.1(ajv@8.21.0)
       immer: 9.0.21
       json-schema-traverse: 1.0.0
       leven: 3.1.0
@@ -3374,11 +3374,11 @@ snapshots:
       '@openlint/openlint-formats': 0.1.0
       '@openlint/openlint-functions': 0.2.0
       '@openlint/openlint-runtime': 0.0.1
-      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.20.0)
+      '@stoplight/better-ajv-errors': 1.0.3(ajv@8.21.0)
       '@stoplight/json': 3.21.7
       '@stoplight/types': 13.20.0
-      ajv: 8.20.0
-      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv: 8.21.0
+      ajv-formats: 2.1.1(ajv@8.21.0)
       json-schema-traverse: 1.0.0
       leven: 3.1.0
       lodash: 4.18.1
@@ -3510,9 +3510,9 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 2.3.2
 
-  '@stoplight/better-ajv-errors@1.0.3(ajv@8.20.0)':
+  '@stoplight/better-ajv-errors@1.0.3(ajv@8.21.0)':
     dependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
       jsonpointer: 5.0.1
       leven: 3.1.0
 
@@ -3881,32 +3881,32 @@ snapshots:
 
   acorn@8.19.2: {}
 
-  ajv-draft-04@1.0.0(ajv@8.20.0):
+  ajv-draft-04@1.0.0(ajv@8.21.0):
     optionalDependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
 
-  ajv-errors@3.0.0(ajv@8.20.0):
+  ajv-errors@3.0.0(ajv@8.21.0):
     dependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
 
-  ajv-formats@2.1.1(ajv@8.20.0):
+  ajv-formats@2.1.1(ajv@8.21.0):
     optionalDependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
 
-  ajv-formats@3.0.1(ajv@8.20.0):
+  ajv-formats@3.0.1(ajv@8.21.0):
     optionalDependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
 
   ajv@6.15.0:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  ajv@8.20.0:
+  ajv@8.21.0:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
@@ -4152,7 +4152,7 @@ snapshots:
       espree: 11.2.0
       esquery: 1.7.0
       esutils: 2.0.3
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       file-entry-cache: 11.1.5
       find-up: 5.0.0
       glob-parent: 6.0.2
@@ -4192,7 +4192,7 @@ snapshots:
 
   expr-eval-fork@3.0.3: {}
 
-  fast-deep-equal@3.1.3: {}
+  fast-deep-equal@3.1.5: {}
 
   fast-diff@1.3.0: {}
 
